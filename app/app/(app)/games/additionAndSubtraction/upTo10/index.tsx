@@ -13,6 +13,7 @@ export default function TabOneScreen() {
 
     const COLOR_EASY = "#d9ead3";
     const COLOR_MEDIUM = "#fff2cc";
+    const COLOR_LOVE = "#f4d6e6";
     const COLOR_HARD = "#f4cccc";
 
     const amountColumns = 2
@@ -24,109 +25,115 @@ export default function TabOneScreen() {
     function renderTasks(){
         let output = [];
 
-        // Einfach: Ergebnisse bis 9. Schwer: zusätzlich Aufgaben mit Ergebnis 10 (z. B. 7 + 3, 10 - 4)
+        // Verliebte Zahlen: Ergebnis immer 10 (z. B. 3 + 7, 10 - 7). Alle Aufgaben: Ergebnisse bis 9.
         output.push(renderGameTypeCard("Addition (+)", {
             addition: true,
             subtraction: false,
             taskGeneratorSettings: {
                 firstNumberNumberMin: 1,
-                firstNumberNumberMax: 10,
+                firstNumberNumberMax: 9,
                 firstNumberAllowedMultipleOfTen: false,
                 secondNumberNumberMin: 1,
-                secondNumberNumberMax: 10,
+                secondNumberNumberMax: 9,
                 secondNumberAllowedMultipleOfTen: false,
-                solutionMinInclusive: 1,
+                solutionMinInclusive: 10,
                 solutionMaxInclusive: 10,
-                solutionAllowedMultipleOfTen: false,
-                includeTasksWithCarryOver: false,
+                solutionAllowedMultipleOfTen: true,
+                includeTasksWithCarryOver: true,
                 includeTasksWithoutCarryOver: true,
+                randomNumberOrder: true,
             }
-        }, renderStars(1, "Einfach"), COLOR_EASY))
+        }, renderStars(0, "Verliebte Zahlen"), COLOR_LOVE))
         output.push(renderGameTypeCard("Addition (+)", {
             addition: true,
             subtraction: false,
             taskGeneratorSettings: {
                 firstNumberNumberMin: 1,
-                firstNumberNumberMax: 10,
+                firstNumberNumberMax: 9,
                 firstNumberAllowedMultipleOfTen: false,
                 secondNumberNumberMin: 1,
-                secondNumberNumberMax: 10,
+                secondNumberNumberMax: 9,
                 secondNumberAllowedMultipleOfTen: false,
                 solutionMinInclusive: 1,
-                solutionMaxInclusive: 10,
-                solutionAllowedMultipleOfTen: true,
+                solutionMaxInclusive: 9,
+                solutionAllowedMultipleOfTen: false,
                 includeTasksWithCarryOver: true,
                 includeTasksWithoutCarryOver: true,
+                randomNumberOrder: true,
             }
-        }, renderStars(2, "Schwer"), COLOR_HARD))
+        }, renderStars(0, "Alle Aufgaben"), COLOR_EASY))
         output.push(renderGameTypeCard("Subtraktion (–)", {
             addition: false,
             subtraction: true,
             taskGeneratorSettings: {
                 firstNumberNumberMin: 1,
-                firstNumberNumberMax: 10,
+                firstNumberNumberMax: 9,
                 firstNumberAllowedMultipleOfTen: false,
                 secondNumberNumberMin: 1,
-                secondNumberNumberMax: 10,
+                secondNumberNumberMax: 9,
                 secondNumberAllowedMultipleOfTen: false,
-                solutionMinInclusive: 1,
+                solutionMinInclusive: 10,
                 solutionMaxInclusive: 10,
-                solutionAllowedMultipleOfTen: false,
-                includeTasksWithCarryOver: false,
+                solutionAllowedMultipleOfTen: true,
+                includeTasksWithCarryOver: true,
                 includeTasksWithoutCarryOver: true,
+                randomNumberOrder: true,
             }
-        }, renderStars(1, "Einfach"), COLOR_EASY))
+        }, renderStars(0, "Verliebte Zahlen"), COLOR_LOVE))
         output.push(renderGameTypeCard("Subtraktion (–)", {
             addition: false,
             subtraction: true,
             taskGeneratorSettings: {
                 firstNumberNumberMin: 1,
-                firstNumberNumberMax: 10,
+                firstNumberNumberMax: 9,
                 firstNumberAllowedMultipleOfTen: false,
                 secondNumberNumberMin: 1,
-                secondNumberNumberMax: 10,
+                secondNumberNumberMax: 9,
                 secondNumberAllowedMultipleOfTen: false,
                 solutionMinInclusive: 1,
-                solutionMaxInclusive: 10,
-                solutionAllowedMultipleOfTen: true,
-                includeTasksWithCarryOver: true,
-                includeTasksWithoutCarryOver: true,
-            }
-        }, renderStars(2, "Schwer"), COLOR_HARD))
-        output.push(renderGameTypeCard("Mix (+,–)", {
-            addition: true,
-            subtraction: true,
-            taskGeneratorSettings: {
-                firstNumberNumberMin: 1,
-                firstNumberNumberMax: 10,
-                firstNumberAllowedMultipleOfTen: false,
-                secondNumberNumberMin: 1,
-                secondNumberNumberMax: 10,
-                secondNumberAllowedMultipleOfTen: false,
-                solutionMinInclusive: 1,
-                solutionMaxInclusive: 10,
+                solutionMaxInclusive: 9,
                 solutionAllowedMultipleOfTen: false,
-                includeTasksWithCarryOver: false,
+                includeTasksWithCarryOver: true,
                 includeTasksWithoutCarryOver: true,
+                randomNumberOrder: true,
             }
-        }, renderStars(1, "Einfach"), COLOR_EASY))
+        }, renderStars(0, "Alle Aufgaben"), COLOR_EASY))
         output.push(renderGameTypeCard("Mix (+,–)", {
             addition: true,
             subtraction: true,
             taskGeneratorSettings: {
                 firstNumberNumberMin: 1,
-                firstNumberNumberMax: 10,
+                firstNumberNumberMax: 9,
                 firstNumberAllowedMultipleOfTen: false,
                 secondNumberNumberMin: 1,
-                secondNumberNumberMax: 10,
+                secondNumberNumberMax: 9,
                 secondNumberAllowedMultipleOfTen: false,
-                solutionMinInclusive: 1,
+                solutionMinInclusive: 10,
                 solutionMaxInclusive: 10,
                 solutionAllowedMultipleOfTen: true,
                 includeTasksWithCarryOver: true,
                 includeTasksWithoutCarryOver: true,
+                randomNumberOrder: true,
             }
-        }, renderStars(2, "Schwer"), COLOR_HARD))
+        }, renderStars(0, "Verliebte Zahlen"), COLOR_LOVE))
+        output.push(renderGameTypeCard("Mix (+,–)", {
+            addition: true,
+            subtraction: true,
+            taskGeneratorSettings: {
+                firstNumberNumberMin: 1,
+                firstNumberNumberMax: 9,
+                firstNumberAllowedMultipleOfTen: false,
+                secondNumberNumberMin: 1,
+                secondNumberNumberMax: 9,
+                secondNumberAllowedMultipleOfTen: false,
+                solutionMinInclusive: 1,
+                solutionMaxInclusive: 9,
+                solutionAllowedMultipleOfTen: false,
+                includeTasksWithCarryOver: true,
+                includeTasksWithoutCarryOver: true,
+                randomNumberOrder: true,
+            }
+        }, renderStars(0, "Alle Aufgaben"), COLOR_EASY))
 
         return output;
     }
