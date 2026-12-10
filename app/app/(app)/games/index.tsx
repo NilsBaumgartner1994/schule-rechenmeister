@@ -6,6 +6,7 @@ import {BreakPoint, useBreakPointValue} from "@/helper/device/DeviceHelper";
 import {router} from "expo-router";
 import {MyButton} from "@/components/buttons/MyButton";
 import {getRouteToMultiplicationAndDivisionIndex} from "@/app/(app)/games/little1x1";
+import {getRouteToAdditionAndSubtractionUpTo10} from "@/app/(app)/games/additionAndSubtraction/upTo10";
 import {getRouteToAdditionAndSubtractionUpTo20} from "@/app/(app)/games/additionAndSubtraction/upTo20";
 import {getRouteToAdditionAndSubtractionUpTo100} from "@/app/(app)/games/additionAndSubtraction/upTo100";
 
@@ -27,6 +28,10 @@ export default function TabOneScreen() {
 
     const data: DataItem[] = []
 
+    data.push({key: "0", data: {
+            title: "Rechnen bis 10",
+        route: getRouteToAdditionAndSubtractionUpTo10(),
+    }})
     data.push({key: "1", data: {
             title: "Rechnen bis 20",
         route: getRouteToAdditionAndSubtractionUpTo20(),
