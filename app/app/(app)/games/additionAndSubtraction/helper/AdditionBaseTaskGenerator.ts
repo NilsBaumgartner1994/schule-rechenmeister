@@ -10,6 +10,7 @@ export type AdditionTaskGeneratorSettings = {
     solutionMinInclusive: number;
     solutionMaxInclusive: number;
     solutionAllowedMultipleOfTen: boolean;
+    randomNumberOrder?: boolean; // e.g. show 3+7 as well as 7+3, and 10-3 as well as 10-7
 }
 
 export type TaskWithSolutionType = {

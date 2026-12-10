@@ -70,6 +70,14 @@ export default function TabLayout() {
               showBackButton: true
           })}
           {useRenderMyDrawerScreen({
+              routeName: 'games/additionAndSubtraction/upTo10/index',
+              label: "Addition und Subtraktion bis 10",
+              title: "Addition und Subtraktion bis 10",
+              icon: 'gamepad',
+              visibleInDrawer: false,
+              showBackButton: true
+          })}
+          {useRenderMyDrawerScreen({
               routeName: 'games/additionAndSubtraction/upTo20/index',
               label: "Addition und Subtraktion bis 20",
             title: "Addition und Subtraktion bis 20",

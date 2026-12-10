@@ -41,6 +41,7 @@ export default function TabOneScreen() {
                 solutionAllowedMultipleOfTen: false,
                 includeTasksWithCarryOver: false,
                 includeTasksWithoutCarryOver: true,
+                randomNumberOrder: true,
             }
         }, renderStars(1, "Einfach"), COLOR_EASY))
         output.push(renderGameTypeCard("Addition (+)", {
@@ -58,6 +59,7 @@ export default function TabOneScreen() {
                 solutionAllowedMultipleOfTen: false,
                 includeTasksWithCarryOver: true,
                 includeTasksWithoutCarryOver: false,
+                randomNumberOrder: true,
             }
         }, renderStars(2, "Schwer"), COLOR_HARD))
         output.push(renderGameTypeCard("Subtraktion (–)", {
@@ -75,6 +77,7 @@ export default function TabOneScreen() {
                 solutionAllowedMultipleOfTen: false,
                 includeTasksWithCarryOver: false,
                 includeTasksWithoutCarryOver: true,
+                randomNumberOrder: true,
             }
         }, renderStars(1, "Einfach"), COLOR_EASY))
         output.push(renderGameTypeCard("Subtraktion (–)", {
@@ -92,6 +95,7 @@ export default function TabOneScreen() {
                 solutionAllowedMultipleOfTen: false,
                 includeTasksWithCarryOver: true,
                 includeTasksWithoutCarryOver: false,
+                randomNumberOrder: true,
             }
         }, renderStars(2, "Schwer"), COLOR_HARD))
         output.push(renderGameTypeCard("Mix (+,–)", {
@@ -109,6 +113,7 @@ export default function TabOneScreen() {
                 solutionAllowedMultipleOfTen: false,
                 includeTasksWithCarryOver: false,
                 includeTasksWithoutCarryOver: true,
+                randomNumberOrder: true,
             }
         }, renderStars(1, "Einfach"), COLOR_EASY))
         output.push(renderGameTypeCard("Mix (+,–)", {
@@ -126,6 +131,7 @@ export default function TabOneScreen() {
                 solutionAllowedMultipleOfTen: false,
                 includeTasksWithCarryOver: true,
                 includeTasksWithoutCarryOver: false,
+                randomNumberOrder: true,
             }
         }, renderStars(2, "Schwer"), COLOR_HARD))
 

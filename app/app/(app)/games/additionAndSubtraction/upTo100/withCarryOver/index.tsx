@@ -46,6 +46,7 @@ export default function TabOneScreen() {
                     solutionAllowedMultipleOfTen: false,
                     includeTasksWithCarryOver: true,
                     includeTasksWithoutCarryOver: false,
+                    randomNumberOrder: true,
                 }
             }, renderStars(1, "Einfach"), COLOR_EASY))
             output.push(renderGameTypeCard(name, {
@@ -63,6 +64,7 @@ export default function TabOneScreen() {
                     solutionAllowedMultipleOfTen: false,
                     includeTasksWithCarryOver: true,
                     includeTasksWithoutCarryOver: false,
+                    randomNumberOrder: true,
                 }
             }, renderStars(2, "Schwer"), COLOR_HARD))
         }

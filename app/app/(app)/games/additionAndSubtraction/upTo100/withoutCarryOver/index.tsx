@@ -46,6 +46,7 @@ export default function TabOneScreen() {
                     solutionAllowedMultipleOfTen: false,
                     includeTasksWithCarryOver: false,
                     includeTasksWithoutCarryOver: true,
+                    randomNumberOrder: true,
                 }
             }, renderStars(1, "Einfach"), COLOR_EASY))
 
@@ -64,6 +65,7 @@ export default function TabOneScreen() {
                     solutionAllowedMultipleOfTen: false,
                     includeTasksWithCarryOver: false,
                     includeTasksWithoutCarryOver: true,
+                    randomNumberOrder: true,
                 }
             }, renderStars(3, "Schwer"), COLOR_HARD))
         }
