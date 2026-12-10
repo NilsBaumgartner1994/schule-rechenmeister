@@ -13,7 +13,8 @@ export default function TabOneScreen() {
 
     const COLOR_EASY = "#d9ead3";
     const COLOR_MEDIUM = "#fff2cc";
-    const COLOR_LOVE = "#f4d6e6";
+    const COLOR_LOVE = "#d9ead3"; // hellgrün
+    const COLOR_ALL = "#93c47d"; // dunkelgrün
     const COLOR_HARD = "#f4cccc";
 
     const amountColumns = 2
@@ -43,7 +44,7 @@ export default function TabOneScreen() {
                 includeTasksWithoutCarryOver: true,
                 randomNumberOrder: true,
             }
-        }, renderStars(0, "Verliebte Zahlen"), COLOR_LOVE))
+        }, renderStars(0, "Verliebte Zahlen ❤️"), COLOR_LOVE))
         output.push(renderGameTypeCard("Addition (+)", {
             addition: true,
             subtraction: false,
@@ -61,7 +62,7 @@ export default function TabOneScreen() {
                 includeTasksWithoutCarryOver: true,
                 randomNumberOrder: true,
             }
-        }, renderStars(0, "Alle Aufgaben"), COLOR_EASY))
+        }, renderStars(0, "Alle Aufgaben"), COLOR_ALL))
         output.push(renderGameTypeCard("Subtraktion (–)", {
             addition: false,
             subtraction: true,
@@ -79,7 +80,7 @@ export default function TabOneScreen() {
                 includeTasksWithoutCarryOver: true,
                 randomNumberOrder: true,
             }
-        }, renderStars(0, "Verliebte Zahlen"), COLOR_LOVE))
+        }, renderStars(0, "Verliebte Zahlen ❤️"), COLOR_LOVE))
         output.push(renderGameTypeCard("Subtraktion (–)", {
             addition: false,
             subtraction: true,
@@ -97,7 +98,7 @@ export default function TabOneScreen() {
                 includeTasksWithoutCarryOver: true,
                 randomNumberOrder: true,
             }
-        }, renderStars(0, "Alle Aufgaben"), COLOR_EASY))
+        }, renderStars(0, "Alle Aufgaben"), COLOR_ALL))
         output.push(renderGameTypeCard("Mix (+,–)", {
             addition: true,
             subtraction: true,
@@ -115,7 +116,7 @@ export default function TabOneScreen() {
                 includeTasksWithoutCarryOver: true,
                 randomNumberOrder: true,
             }
-        }, renderStars(0, "Verliebte Zahlen"), COLOR_LOVE))
+        }, renderStars(0, "Verliebte Zahlen ❤️"), COLOR_LOVE))
         output.push(renderGameTypeCard("Mix (+,–)", {
             addition: true,
             subtraction: true,
@@ -133,7 +134,7 @@ export default function TabOneScreen() {
                 includeTasksWithoutCarryOver: true,
                 randomNumberOrder: true,
             }
-        }, renderStars(0, "Alle Aufgaben"), COLOR_EASY))
+        }, renderStars(0, "Alle Aufgaben"), COLOR_ALL))
 
         return output;
     }
